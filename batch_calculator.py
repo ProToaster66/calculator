@@ -18,4 +18,29 @@ def process_calculation(operation, a_text, b_text):
     Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
     See the brief for the full contract. You may add small helper functions.
     """
-    raise NotImplementedError("Complete process_calculation for the coursework")
+    operationInp = operation.strip()
+    a_text = a_text.strip()
+    b_text = b_text.strip()
+
+    operationsList = {"add": add, "subtract": subtract, "multiply": multiply, "divide": divide}
+
+    if operationInp not in operationsList: 
+        return ("ERROR", "", "UNKNOWN_OPERATION")
+
+    valueA = a_text
+    valueB = b_text
+
+    if valueA == "":
+        issue = 1
+    if valueB == "":
+        issue = 1
+
+    if issue == 1:
+        return ("ERROR", "", "INVALID_NUMBER") 
+
+    if operation == "divide" and valueB == 0 or valueA == 0:
+        return ("ERROR", "", "DIVISION_BY_ZERO") 
+
+    result = operationsList[operationInp](valueA, valueB)
+    return ("OK", result, "")
+    #raise NotImplementedError("Complete process_calculation for the coursework")
