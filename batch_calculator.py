@@ -6,6 +6,20 @@ file handling are supplied; write your own processing logic and tests.
 
 from calculator import add, subtract, multiply, divide
 
+def validation(text):
+    if text == "":
+        return None
+    try: 
+        intvalue = int(text)
+        return intvalue
+    except ValueError:
+        pass
+    try: 
+        floatvalue = float(text)
+    except ValueError:
+        return None
+    return floatvalue
+
 
 def process_calculation(operation, a_text, b_text):
     """Return (status, result, error_code) for one calculation.
@@ -27,12 +41,15 @@ def process_calculation(operation, a_text, b_text):
     if operationInp not in operationsList: 
         return ("ERROR", "", "UNKNOWN_OPERATION")
 
-    valueA = a_text
-    valueB = b_text
+    valueA = validation(a_text)
+    valueB = validation(b_text)
 
-    if valueA == "":
+    issue = 0
+
+
+    if valueA is None:
         issue = 1
-    if valueB == "":
+    if valueB is None:
         issue = 1
 
     if issue == 1:
