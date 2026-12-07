@@ -22,3 +22,6 @@ def test_divide_uneven():
 	result = divide(a, b)
 	#assert
 	assert result == 2.5
+
+def test_divide_zero():
+	assert divide(6, 0) == "ERROR"
