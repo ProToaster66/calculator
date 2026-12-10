@@ -25,3 +25,13 @@ def test_divide_uneven():
 
 def test_divide_zero():
 	assert divide(6, 0) == "ERROR"
+
+def test_add_negative():
+	assert add(-8, 4) == -4
+
+def test_add_decimal():
+	assert add(2.5, 5.5) == 8
+
+def test_whitespace():
+	assert subtract( 10 , 5 ) == 5
+

@@ -26,10 +26,10 @@ submit the final CI run as a separate PDF or screenshot.
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
+- Requirement and retained test: the program should output "ERROR"" when attempting to divide by zero
+- Expected result and actual failure: before being added, ./check.sh and ci in github should fail. observe: ci_failure_fixed.png, ci_failure.png, failure.png and failure_fixed.png
+- Before/fix commits: 8c4027bf650ee32447def8b4dccbb3e903cf3620
+- Failing/passing local runs: observe: failure.png and failure_fixed.png
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
 - CI diagnosis: [event, runner, job, failed step and useful log message]
 - Cause and implementation fix: [explain what changed and why]
