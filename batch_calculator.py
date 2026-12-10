@@ -32,9 +32,9 @@ def process_calculation(operation, a_text, b_text):
     Check errors in order: UNKNOWN_OPERATION, INVALID_NUMBER, DIVISION_BY_ZERO.
     See the brief for the full contract. You may add small helper functions.
     """
-    operationInp = operation.strip()
-    a_text = a_text.strip()
-    b_text = b_text.strip()
+    operationInp = operation #.strip(" ")
+    #a_text = a_text.strip(" ")
+    #b_text = b_text.strip(" ")
 
     operationsList = {"add": add, "subtract": subtract, "multiply": multiply, "divide": divide}
 
