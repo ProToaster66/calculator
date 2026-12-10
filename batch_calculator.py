@@ -53,7 +53,7 @@ def process_calculation(operation, a_text, b_text):
         issue = 1
 
     if issue == 1:
-        return ("ERROR", "", "INVALID_NUMBER") 
+        return ("ERROR", "", "INVALID_NUMBERs") 
 
     if operation == "divide" and valueB == 0 or valueA == 0:
         return ("ERROR", "", "DIVISION_BY_ZERO") 
